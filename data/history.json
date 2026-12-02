@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:39:40.924Z",
+  "updatedAt": "2026-12-02T21:56:02.621Z",
   "records": [
     {
       "date": "2026-01-02",
@@ -1706,8 +1706,7 @@
         "us30y": 5.27,
         "arkRisk": 69.7,
         "putCall": 0.95,
-        "usdtwd": 31.633,
-        "wti": 94.6500015258789
+        "usdtwd": 31.633
       }
     },
     {
@@ -2716,15 +2715,28 @@
         "us2y": 4.74,
         "us10y": 4.93,
         "us30y": 5.31,
-        "wti": 95.66000366210938,
-        "foreignFutures": -109983
+        "foreignFutures": -109983,
+        "wti": 95.66000366210938
       }
     },
     {
       "date": "2026-12-01",
       "values": {
         "usdtwd": 32.943,
-        "marginMaintenance": 166.97
+        "marginMaintenance": 166.97,
+        "vix": 19.260000228881836,
+        "dxy": 104.72000122070312,
+        "gold": 3627.699951171875,
+        "wti": 94.79000091552734,
+        "putCall": 0.88,
+        "foreignFutures": -110584
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "values": {
+        "usdtwd": 32.991,
+        "marginMaintenance": 168.53
       }
     }
   ]
