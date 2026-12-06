@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:00:15.423Z",
+  "updatedAt": "2026-12-06T08:12:53.706Z",
   "records": [
     {
       "date": "2026-01-02",
@@ -2772,8 +2772,8 @@
         "putCall": 0.91,
         "usdtwd": 32.981,
         "marginMaintenance": 169.67,
-        "wti": 91.62999725341797,
-        "foreignFutures": -103586
+        "foreignFutures": -103586,
+        "wti": 91.62999725341797
       }
     }
   ]
