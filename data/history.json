@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:47:41.974Z",
+  "updatedAt": "2026-12-18T05:55:22.205Z",
   "records": [
     {
       "date": "2026-01-02",
@@ -2903,14 +2903,14 @@
       "values": {
         "dxy": 106.05000305175781,
         "gold": 3734.60009765625,
-        "wti": 89.66000366210938,
         "putCall": 0.73,
         "us2y": 4.81,
         "us10y": 4.99,
         "us30y": 5.38,
         "usdtwd": 33.12,
         "foreignFutures": -101935,
-        "marginMaintenance": 160.59
+        "marginMaintenance": 160.59,
+        "wti": 89.66000366210938
       }
     }
   ]
